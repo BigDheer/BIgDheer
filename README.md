@@ -1,16 +1,28 @@
 ## Hi there 👋
 
-<!--
-**BigDheer/BIgDheer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Dheer! 👋
 
-Here are some ideas to get you started:
+### First Year Computer Engineering Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub!
+
+## About Me
+
+- 🎓 Computer Engineering Student at DJ Sanghvi
+- 💻 Currently learning C Programming
+- 🚀 Exploring Software Development
+- 🧠 Interested in AI and Technology
+
+## Languages & Tools
+
+- C
+- Git
+- GitHub
+
+## My Projects
+
+More projects coming soon!
+
+---
+
+*Learning something new every day.*
